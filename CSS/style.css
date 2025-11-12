@@ -1,0 +1,16 @@
+body {
+    background-color: rgb(79, 3, 150);
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:haver {
+    transform: scale(1.05);
+}
+
+.nav {
+    background-color: black;
+}
+
